@@ -48,7 +48,7 @@ Revision_1 branch:
 percent.mt < 10
 ```
 
-The revision branch is used to compare a stricter mitochondrial filtering threshold with the stable main branch.
+This revision branch uses the stricter threshold (percent.mt < 10) to test the effect of removing more high-mitochondrial cells.
 
 ## Dimensional reduction and clustering parameters
 
