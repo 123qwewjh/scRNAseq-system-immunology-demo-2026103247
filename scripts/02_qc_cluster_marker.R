@@ -53,7 +53,7 @@ seu <- subset(
   subset =
     nFeature_RNA > 200 &
     nFeature_RNA < 6000 &
-    percent.mt < 15
+    percent.mt < 10
 )
 
 # 5. Normalize data
